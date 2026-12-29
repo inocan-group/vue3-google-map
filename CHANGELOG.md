@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. Versions are managed automatically by [release-please](https://github.com/googleapis/release-please) from [Conventional Commits](https://www.conventionalcommits.org/).
 
+## [0.27.3](https://github.com/inocan-group/vue3-google-map/compare/v0.27.2...v0.27.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* avoid map setup after GoogleMap unmounts ([#391](https://github.com/inocan-group/vue3-google-map/issues/391)) ([96628ee](https://github.com/inocan-group/vue3-google-map/commit/96628eea2aee85a7462a61cb5376b6b81d42afcd))
+* **MarkerCluster:** redraw a lone marker removed and added back ([32280df](https://github.com/inocan-group/vue3-google-map/commit/32280dfb19f2ea837ad424482fd2b42c607522be)), closes [#396](https://github.com/inocan-group/vue3-google-map/issues/396)
+
 ## [0.27.2](https://github.com/inocan-group/vue3-google-map/compare/v0.27.1...v0.27.2) (2026-07-11)
 
 
